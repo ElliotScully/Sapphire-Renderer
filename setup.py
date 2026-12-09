@@ -44,7 +44,7 @@ In this example, we first create a SapphireRenderer instance. We then add a Toru
 
 ## Documentation
 
-For more detailed information on how to use Sapphire Renderer, please refer to the [official documentation](https://github.com/DarkEden-coding/Sapphire-Renderer)(WIP).
+For more detailed information on how to use Sapphire Renderer, please refer to the [official documentation](https://github.com/ElliotScully/Sapphire-Renderer)(WIP).
 
 ## License
 
@@ -67,7 +67,7 @@ setup(
     description="A package to easily render simple 3D scenes",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/DarkEden-coding/Sapphire-Renderer",
+    url="https://github.com/ElliotScully/Sapphire-Renderer",
     packages=find_packages(),
     python_requires=">=3.7",
     install_requires=install_requires,
